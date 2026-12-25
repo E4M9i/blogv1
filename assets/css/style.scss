@@ -271,6 +271,8 @@ a.navbar-item,
 
 #project {
     .columns {
+        align-items: stretch;
+
         .column {
             border-radius: 0.5rem;
             .image {
@@ -281,18 +283,39 @@ a.navbar-item,
         }
     }
 
-    #project-card {
+    .project-card {
         -webkit-box-shadow: 0px 0px 15px 0px rgba(0, 0, 0, 0.1);
         -moz-box-shadow: 0px 0px 15px 0px rgba(0, 0, 0, 0.1);
         box-shadow: 0px 0px 15px 0px rgba(0, 0, 0, 0.1);
         transform: scale(0.95);
         transition: all 0.5s ease;
         margin-bottom: 0.5rem !important;
-        display: inline-table;
+        display: block;
+
         &:hover {
             transform: scale(0.975);
         }
+
+        > a {
+            display: block;
+            height: 100%;
+        }
+
+        .card {
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .image {
+            flex: none;
+        }
+
+        .card-content {
+            flex: 1;
+        }
     }
+
     .card {
         transition: all 0.25s ease;
         &:hover {
